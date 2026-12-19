@@ -36,8 +36,10 @@ var mailpit = builder.AddContainer("mailpit", "axllent/mailpit", "v1.31")
 var signingKey = Guid.NewGuid().ToString("N");
 var callbackSecret = Guid.NewGuid().ToString("N");
 
-builder.AddProject<Projects.Wayfinder_Umbraco_ReferenceApp>(
-        "referenceapp", launchProfileName: "Wayfinder.Umbraco.ReferenceApp")
+builder.AddDotnetProject(
+        "referenceapp",
+        "../Wayfinder.Umbraco.ReferenceApp/Wayfinder.Umbraco.ReferenceApp.csproj",
+        options => options.LaunchProfileName = "Wayfinder.Umbraco.ReferenceApp")
     .WithReference(mailpit.GetEndpoint("smtp"))
     .WaitFor(mailpit)
     // Umbraco's own SMTP client (Automate's Send Email action goes through IEmailSender).
