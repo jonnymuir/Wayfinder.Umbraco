@@ -21,7 +21,7 @@
          bump that moves OpenIddict without this pin moving in lockstep fails `dotnet restore`
          here (NU1107) rather than crashing a host at boot (as a 7.6.0 -> 7.6.1 drift once did —
          see dependabot.yml's OpenIddict* ignore). -->
-    <OpenIddictVersion>7.7.1</OpenIddictVersion>
+    <OpenIddictVersion>7.7.2</OpenIddictVersion>
     <!-- Microsoft.OpenApi is deliberately NOT pinned in this repo: it flows transitively from
          Umbraco.Cms.Api.Management ($(UmbracoVersion)) at the version Umbraco itself requires
          (17.6.x → 2.9.0+, which clears GHSA-v5pm-xwqc-g5wc, the OpenAPI-parsing resource-exhaustion
