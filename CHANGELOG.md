@@ -7,6 +7,33 @@ versions it depends on; see [Requirements and compatibility](README.md#requireme
 Releases before 3.0.0 are listed on
 [GitHub Releases](https://github.com/jonnymuir/Wayfinder.Umbraco/releases).
 
+## [6.5.0] - 2026-12-20
+
+Depends on Wayfinder 0.32.0, Wayfinder.Editor 0.16.0, Wayfinder.Engine.Worklist 0.6.1 and
+Wayfinder.Rendering.GovUk 0.15.0. `Wayfinder.Umbraco.Starter` 6.5.0 also depends on
+Wayfinder.Engine.Mcp 0.32.0.
+
+### Upgrading
+
+- A site that references Wayfinder packages directly (for example `Wayfinder.Engine` or
+  `Wayfinder.Engine.Mcp`) must move them to 0.32.0 with this release. Wayfinder is 0.x, and a
+  newer or older minor than the one Wayfinder.Umbraco was built against fails at runtime
+  (`MissingMethodException`).
+
+### Changed
+
+- Requires Umbraco 17.9.0 or later (was 17.8.0) and uSync 17.6.5 or later (was 17.5.2).
+  OpenIddict is compiled against 7.7.2, the version Umbraco 17.9.0 ships.
+- The content sanitizer uses HtmlSanitizer 11 (was 9). Its allowlist is unchanged; HtmlSanitizer
+  11 is stricter by default (for example, `name` is removed from `img`, `iframe` and `form` to
+  prevent DOM clobbering), which the allowlist already excluded.
+
+### Security
+
+- `System.Security.Cryptography.Xml`, `System.Security.Cryptography.Pkcs` and
+  `Microsoft.Bcl.Cryptography` are floored at 10.0.16, clearing the December .NET advisories in the
+  copies Umbraco pulls in.
+
 ## [6.4.1] - 2026-11-15
 
 Depends on Wayfinder 0.27.1, Wayfinder.Editor 0.12.0, Wayfinder.Engine.Worklist 0.6.0 and
