@@ -13,8 +13,8 @@
   },
   "devDependencies": {
     "@umbraco-cms/backoffice": "^17.9.0",
-    "typescript": "~7.0.2",
-    "vite": "^8.4.2"
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
   },
   "overrides": {
     "js-yaml": "^4.3.2",
