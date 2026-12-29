@@ -20,7 +20,7 @@
     <PackageReference Include="Umbraco.Automate.Persistence.SqlServer" Version="17.6.1" />
     <!-- Automate's WorkflowCore 3.9.0 pulls OpenTelemetry.Api 1.1.0 (GHSA-g94r-2vxg-569j, fixed
          in 1.15.3). Drop once Automate brings a fixed version itself. -->
-    <PackageReference Include="OpenTelemetry.Api" Version="1.21.0" />
+    <PackageReference Include="OpenTelemetry.Api" Version="1.22.0" />
   </ItemGroup>
 
   <ItemGroup>
