@@ -550,14 +550,14 @@ starter kit reference. The starter's integration tests boot it to prove the
 | **uSync** | 17.x (17.6.5 or later), for blueprint export and import |
 | **Umbraco Automate** | Optional, 17.x, for [support systems](#connect-other-systems-with-umbraco-automate) |
 
-Wayfinder.Umbraco 6.5.0 depends on these Wayfinder packages, installed for you:
+Wayfinder.Umbraco 6.5.1 depends on these Wayfinder packages, installed for you:
 
 | Package | Version | What it provides |
 |---|---|---|
-| `Wayfinder` | 0.32.0 | The domain model and calculation engine. |
-| `Wayfinder.Engine` | 0.32.0 | The state-machine engine. |
+| `Wayfinder` | 0.32.2 | The domain model and calculation engine. |
+| `Wayfinder.Engine` | 0.32.2 | The state-machine engine. |
 | `Wayfinder.Rendering.GovUk` | 0.15.0 | GOV.UK Design System rendering and the component catalog. |
-| `Wayfinder.Editor` | 0.16.0 | The visual editor behind **Settings → Advanced → Blueprints**. |
+| `Wayfinder.Editor` | 0.16.1 | The visual editor behind **Settings → Advanced → Blueprints**. |
 | `Wayfinder.Engine.Worklist` | 0.6.1 | The caseworker worklist rendering. |
 
 Two more are optional and added by the host: `Wayfinder.Engine.Mcp` for

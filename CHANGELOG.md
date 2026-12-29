@@ -7,6 +7,23 @@ versions it depends on; see [Requirements and compatibility](README.md#requireme
 Releases before 3.0.0 are listed on
 [GitHub Releases](https://github.com/jonnymuir/Wayfinder.Umbraco/releases).
 
+## [6.5.1] - 2026-12-29
+
+Depends on Wayfinder 0.32.2, Wayfinder.Editor 0.16.1, Wayfinder.Engine.Worklist 0.6.1 and
+Wayfinder.Rendering.GovUk 0.15.0. `Wayfinder.Umbraco.Starter` 6.5.1 also depends on
+Wayfinder.Engine.Mcp 0.32.2.
+
+### Security
+
+- Wayfinder 0.32.2 brings `YamlDotNet` 18.1.2 (was 18.1.0). Earlier versions carry
+  [GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h), a stack overflow that a
+  crafted YAML document can trigger. A site that treats NuGet audit warnings as errors could not
+  restore this package until this release.
+
+### Changed
+
+- The visual editor's graph canvas is built on React Flow 13 (was 12), from Wayfinder.Editor 0.16.1.
+
 ## [6.5.0] - 2026-12-20
 
 Depends on Wayfinder 0.32.0, Wayfinder.Editor 0.16.0, Wayfinder.Engine.Worklist 0.6.1 and
